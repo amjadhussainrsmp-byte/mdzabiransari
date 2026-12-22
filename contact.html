@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101111">
+<meta name="description" content="Contact Md Zabir Ansari for professional, sporting, media and community enquiries.">
+<title>Contact | Md Zabir Ansari</title>
+<style>
+
+
+:root{--black:#101212;--paper:#eeeae1;--gold:#c9a96b;--muted:#aaa69d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:#171817;font-family:Arial,sans-serif}a{color:inherit;text-decoration:none;transition:opacity .2s ease,color .2s ease}a:hover{opacity:.82}
+.top{height:28px;background:#080909;color:#aaa18f;padding:8px 6%;font-size:9px;letter-spacing:2px;display:flex;justify-content:space-between}
+header{height:76px;background:var(--black);color:#f5f1e9;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid #35352f;position:relative;z-index:4}
+.logo{font-size:28px;font-weight:800;letter-spacing:-.6px}.logo b{color:var(--gold)}.logo small{font-size:8px;letter-spacing:2px;font-weight:400;border-left:1px solid #777;padding-left:12px;margin-left:12px}
+nav{display:flex;align-items:center;gap:30px}nav a{font-size:9px;letter-spacing:1.7px;color:#ddd}nav a:last-child{border:1px solid #766443;padding:13px;color:var(--gold)}nav a.active{color:var(--gold)}
+.menu{display:none;background:none;border:0;color:var(--gold);font-size:25px;cursor:pointer}
+.hero{background:var(--black);color:#f4f0e8;padding:76px 10% 88px;position:relative;overflow:hidden;min-height:390px;display:flex;align-items:center}
+.hero:after{content:"HONOURS";position:absolute;right:-15px;bottom:-52px;font-size:clamp(120px,22vw,270px);font-weight:800;letter-spacing:-12px;color:rgba(255,255,255,.035);pointer-events:none}
+.kicker,.label{font-size:9px;letter-spacing:2.8px;color:var(--gold);font-weight:bold}.kicker:before{content:"";display:inline-block;width:30px;height:1px;background:var(--gold);vertical-align:middle;margin-right:12px}
+h1{font-size:clamp(54px,8vw,104px);line-height:.98;letter-spacing:-3px;margin:32px 0 25px;font-weight:800;position:relative;z-index:1}h1 em,h2 em{color:var(--gold);font-style:normal}
+.intro{font-size:15px;line-height:1.95;letter-spacing:.12px;color:#c5c1b8;max-width:620px;position:relative;z-index:1}.hero-meta{position:absolute;bottom:24px;left:10%;right:10%;display:flex;justify-content:space-between;color:#8f8b80;font-size:8px;letter-spacing:2px}
+.stats{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:20px;padding:38px 10%;background:var(--paper);border-bottom:1px solid #d4cdbf}.stats .intro-stat{font-weight:bold;font-size:18px;line-height:1.3}.stat{border-left:1px solid #cfc6b6;padding-left:20px}.stat strong{display:block;font-size:42px;letter-spacing:-3px}.stat span{font-size:8px;letter-spacing:1.7px;color:#777;line-height:1.8}
+section.content{padding:88px 10%}.section-no{font-size:9px;letter-spacing:2px;color:#98783f;font-weight:bold}.section-head{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:end;margin:30px 0 45px}h2{font-size:clamp(46px,6vw,76px);line-height:1.04;letter-spacing:-2px;margin:0;font-weight:800}.section-head p{font-size:13px;line-height:2;color:#68655e;margin:0 0 5px}
+.awards{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#d2cabb;border:1px solid #d2cabb}.award{background:var(--paper);padding:27px 30px;min-height:145px;display:flex;gap:22px;align-items:flex-start;transition:background .2s ease}.award:hover{background:#e6e0d4}.award-year{font-size:12px;font-weight:bold;color:#98783f;letter-spacing:1px;min-width:42px;padding-top:4px}.award-body{border-left:1px solid #cfc6b6;padding-left:20px}.award h3{font-size:17px;line-height:1.4;margin:0 0 9px;letter-spacing:-.2px}.award p{font-size:11px;line-height:1.7;color:#777;margin:0}.award .source{color:#98783f;font-size:8px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold}
+.band{background:#111414;color:#f4f0e8}.band .section-no{color:var(--gold)}.band .section-head p{color:#aaa69f}.feature{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center;margin-top:35px}.feature-mark{min-height:300px;background:radial-gradient(ellipse at 50% 40%,#5c584e,#262a28 58%,#111);display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;color:var(--gold);font-size:10px;letter-spacing:3px;position:relative;overflow:hidden}.feature-mark strong{display:block;font-size:clamp(35px,5vw,58px);line-height:1.05;letter-spacing:-2px;color:#f4f0e8;margin-top:18px}.feature-copy .eyebrow{font-size:9px;letter-spacing:2px;color:var(--gold);font-weight:bold}.feature-copy h2{font-size:clamp(42px,5vw,65px);margin:20px 0}.feature-copy p{font-size:13px;line-height:2;color:#aaa69f}.closing{background:#e4dfd4;text-align:center;padding:85px 10%}.closing h2{font-size:clamp(42px,6vw,76px);margin:22px 0}.closing p{font-size:13px;color:#68655e;line-height:1.9;max-width:600px;margin:0 auto}
+footer{background:#090b0b;color:white;padding:60px 8% 22px}.footrow{display:flex;justify-content:space-between;gap:25px;padding-bottom:50px}.footbrand{font-size:clamp(42px,6vw,70px);font-weight:800;letter-spacing:-1.8px;line-height:1.02}.footbrand em{font-style:normal;color:var(--gold)}.footcopy{max-width:260px;color:#aaa;font-size:12px;line-height:1.8}.footcopy a{color:var(--gold);font-size:10px;letter-spacing:1px}.copyright{border-top:1px solid #333;padding-top:18px;display:flex;justify-content:space-between;color:#888;font-size:8px;letter-spacing:1px}
+@media(max-width:760px){header{height:68px}.menu{display:block}nav{display:none;position:absolute;z-index:5;top:68px;left:0;right:0;background:#111;padding:25px 7%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.logo{font-size:23px}.logo small{font-size:7px;padding-left:8px;margin-left:8px}.hero{padding:55px 7% 80px;min-height:370px}.hero-meta{left:7%;right:7%;font-size:7px}.stats{grid-template-columns:1fr 1fr;padding:32px 7%;gap:22px}.intro-stat{grid-column:1/-1}.stat{min-height:75px}section.content{padding:65px 7%}.section-head{grid-template-columns:1fr;gap:20px;margin:25px 0 32px}.awards{grid-template-columns:1fr}.award{padding:24px 20px;min-height:125px}.feature{grid-template-columns:1fr;gap:28px}.feature-mark{min-height:230px}.closing{padding:65px 7%}.footrow{flex-direction:column}.footbrand{letter-spacing:-1px}.copyright{gap:15px;flex-wrap:wrap}}
+
+.hero:after{content:"KARATE";}
+.stats{grid-template-columns:1.2fr repeat(3,1fr)}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#d2cabb;border:1px solid #d2cabb}
+.entry{background:var(--paper);padding:25px 28px;min-height:125px;display:flex;gap:20px;align-items:flex-start;transition:background .2s ease}
+.entry:hover{background:#e6e0d4}
+.entry-year{font-size:12px;font-weight:bold;color:#98783f;letter-spacing:1px;min-width:44px;padding-top:4px}
+.entry-body{border-left:1px solid #cfc6b6;padding-left:18px}
+.entry h3{font-size:16px;line-height:1.45;margin:0 0 8px;letter-spacing:-.2px}
+.entry p{font-size:11px;line-height:1.7;color:#777;margin:0}
+.entry .place{color:#98783f;font-size:8px;letter-spacing:1.4px;text-transform:uppercase;font-weight:bold}
+.section-note{font-size:12px;line-height:1.9;color:#777;margin:-20px 0 28px;max-width:700px}
+.camp-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#343833;border:1px solid #343833;margin-top:35px}
+.camp{background:#151918;padding:30px 25px;min-height:190px}
+.camp .year{font-size:10px;letter-spacing:2px;color:var(--gold);font-weight:bold}
+.camp h3{font-size:20px;line-height:1.35;color:#f4f0e8;margin:22px 0 10px}
+.camp p{font-size:11px;line-height:1.8;color:#aaa69f;margin:0}
+@media(max-width:760px){.timeline{grid-template-columns:1fr}.camp-list{grid-template-columns:1fr}.camp{min-height:145px}}
+
+.contact-hero{padding:clamp(65px,10vw,130px) 7vw 70px;background:var(--black,#101212);color:var(--paper,#eeeae1);position:relative;overflow:hidden}
+.contact-hero .kicker{color:var(--gold,#c9a96b)}
+.contact-hero h1{font-size:clamp(58px,10vw,132px);line-height:.88;letter-spacing:-.075em;margin:35px 0 28px;font-weight:700}
+.contact-hero h1 em{font-style:normal;color:var(--gold,#c9a96b)}
+.contact-hero .lead{max-width:540px;color:#b9b6ae;font-size:14px;line-height:1.9}
+.contact-hero .hero-meta{display:flex;justify-content:space-between;gap:20px;margin-top:85px;padding-top:18px;border-top:1px solid #444640;color:#a5a39b;font-size:9px;letter-spacing:1.8px}
+.contact-wrap{padding:85px 7vw 105px;background:var(--paper,#eeeae1)}
+.contact-intro{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:end;margin-bottom:55px}
+.contact-intro .section-no{color:#98783f;font-size:10px;letter-spacing:2px;font-weight:bold}
+.contact-intro h2{font-size:clamp(34px,5vw,60px);line-height:1;letter-spacing:-.055em;margin:20px 0 0;color:#171918}
+.contact-intro h2 em{font-style:normal;color:#98783f}
+.contact-intro p{font-size:13px;line-height:1.9;color:#777;max-width:480px;margin:0}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#d1c9bb;border:1px solid #d1c9bb}
+.contact-card{background:var(--paper,#eeeae1);padding:34px 30px 38px;min-height:260px;display:flex;flex-direction:column;align-items:flex-start}
+.contact-card .number{font-size:10px;letter-spacing:1.8px;color:#98783f;font-weight:bold}
+.contact-card .symbol{font-size:27px;color:#98783f;margin:35px 0 18px;line-height:1}
+.contact-card h3{font-size:19px;margin:0 0 12px;color:#171918}
+.contact-card p{font-size:12px;line-height:1.85;color:#777;margin:0 0 22px}
+.contact-card a{margin-top:auto;color:#171918;text-decoration:none;font-size:11px;font-weight:bold;letter-spacing:1px;border-bottom:1px solid #98783f;padding-bottom:6px;overflow-wrap:anywhere}
+.contact-card a:hover{color:#98783f}
+.contact-card .address{font-size:15px;line-height:1.6;color:#242725;font-weight:600;max-width:240px}
+.note-panel{margin-top:1px;background:#151918;color:#eeeae1;padding:42px 45px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.note-panel .kicker{color:var(--gold,#c9a96b);font-size:9px;letter-spacing:2px;font-weight:bold}
+.note-panel h3{font-size:clamp(24px,3vw,38px);line-height:1.12;letter-spacing:-.04em;margin:15px 0 0}
+.note-panel p{font-size:12px;line-height:1.9;color:#aaa69f;margin:0}
+.contact-footer-cta{padding:75px 7vw;background:#e4dfd4;text-align:center}
+.contact-footer-cta .kicker{color:#98783f}
+.contact-footer-cta h2{font-size:clamp(34px,6vw,70px);line-height:.98;letter-spacing:-.06em;margin:22px 0;color:#171918}
+.contact-footer-cta h2 em{font-style:normal;color:#98783f}
+.contact-footer-cta p{font-size:12px;color:#777;line-height:1.8;max-width:500px;margin:0 auto}
+@media(max-width:760px){
+.contact-hero{padding:75px 6vw 55px}
+.contact-hero .hero-meta{margin-top:55px;flex-direction:column;gap:10px}
+.contact-wrap{padding:65px 6vw 75px}
+.contact-intro{grid-template-columns:1fr;gap:20px;margin-bottom:35px}
+.contact-grid{grid-template-columns:1fr}
+.contact-card{min-height:220px;padding:28px 25px}
+.contact-card .symbol{margin:25px 0 14px}
+.note-panel{grid-template-columns:1fr;padding:32px 25px;gap:18px}
+.contact-footer-cta{padding:60px 6vw}
+}
+</style>
+</head>
+<body>
+<div class="top"><span>OFFICIAL WEBSITE</span><span>ATHLETE · MENTOR · FOUNDER</span></div>
+<header>
+<a class="logo" href="home.html">MZA<b>.</b><small>MD ZABIR ANSARI</small></a>
+<button class="menu" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="home.html">HOME</a>
+<a href="biography.html">BIOGRAPHY</a>
+<a href="awards.html">AWARDS & HONOURS</a>
+<a href="socialwork.html">SOCIAL WORK</a>
+<a href="karate-career.html">KARATE CAREER</a>
+<a href="home.html#journey">JOURNEY</a>
+<a class="active" href="contact.html">CONTACT</a>
+</nav>
+</header>
+
+<main>
+<section class="contact-hero">
+<div class="kicker">LET'S CONNECT · PROFESSIONAL ENQUIRIES</div>
+<h1>GET IN<br><em>TOUCH.</em></h1>
+<p class="lead">For sporting engagements, collaborations, media enquiries, community initiatives and professional correspondence, please use the contact details below.</p>
+<div class="hero-meta"><span>MD ZABIR ANSARI · INDIA</span><span>OPEN FOR MEANINGFUL CONNECTIONS ↓</span></div>
+</section>
+
+<section class="contact-wrap">
+<div class="contact-intro">
+<div><div class="section-no">01 / CONTACT DETAILS</div><h2>REACH OUT.<br><em>CONNECT.</em></h2></div>
+<p>Whether you would like to discuss a programme, invite him to an event, explore a collaboration or get in touch for any professional matter, he welcomes your message.</p>
+</div>
+
+<div class="contact-grid">
+<article class="contact-card">
+<div class="number">01 — EMAIL</div><div class="symbol">✉</div>
+<h3>Write an Email</h3>
+<p>For formal communication, invitations, media and partnership enquiries.</p>
+<a href="mailto:ansarimdzabir@gmail.com">ANSARIMDZABIR@GMAIL.COM ↗</a>
+</article>
+<article class="contact-card">
+<div class="number">02 — PHONE</div><div class="symbol">＋</div>
+<h3>Call Directly</h3>
+<p>For direct communication and time-sensitive enquiries.</p>
+<a href="tel:+91880982618">+91 8809828618 ↗</a>
+</article>
+<article class="contact-card">
+<div class="number">03 — IN PERSON</div><div class="symbol">⌖</div>
+<h3>Meet in Person</h3>
+<p>Appointments and in-person meetings can be arranged at:</p>
+<div class="address">Office of the Zenith Social Foundation<br>Patna, Bihar, India</div>
+</article>
+</div>
+
+<div class="note-panel">
+<div><div class="kicker">A NOTE ON MEETINGS</div><h3>LET'S MAKE THE<br>CONVERSATION COUNT.</h3></div>
+<p>For an in-person meeting at the Office of the Zenith Social Foundation in Patna, please get in touch by phone or email in advance to coordinate a suitable time.</p>
+</div>
+</section>
+
+<section class="contact-footer-cta">
+<div class="kicker">SPORT · SERVICE · COMMUNITY</div>
+<h2>GOOD THINGS<br>BEGIN WITH <em>A CONVERSATION.</em></h2>
+<p>Thank you for your interest. Your message and time are appreciated.</p>
+</section>
+</main>
+
+<footer id="contact">
+<div class="footrow">
+<div><div class="label">THE OFFICIAL WEBSITE OF</div><div class="footbrand">MD ZABIR<br><em>ANSARI.</em></div></div>
+<div class="footcopy"><div class="label">CONNECT</div><p>For sporting, media, training and professional enquiries.</p><a href="mailto:ansarimdzabir@gmail.com">CONTACT BY EMAIL ↗</a></div>
+</div>
+<div class="copyright"><span>© <span id="year"></span> MD ZABIR ANSARI</span><a href="#">BACK TO TOP ↑</a><span>BUILT AROUND DISCIPLINE.</span></div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
