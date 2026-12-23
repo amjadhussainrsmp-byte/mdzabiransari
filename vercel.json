@@ -1,0 +1,13 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/home.html"
+    },
+    {
+      "source": "/:page",
+      "destination": "/:page.html"
+    }
+  ]
+}
